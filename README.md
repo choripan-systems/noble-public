@@ -1,13 +1,12 @@
 # 1. Introduction
 
-**noble** is a device that can give a "new life" to your indoor bike trainer, by adding features to it that solve real-world problems.
+**noble** is a device that can give a "new life" to your indoor bike trainer, by adding features to it that solve a few real-world problems.
 
-These are some of **noble**'s features:
+Below are some of **noble**'s main features:
 
 * Adds Direct Connect (DIRCON) support over WiFi.
 * Can bridge over DIRCON up to 3 external Bluetooth sensors: heart rate monitor, cadence, power meter.
-* Adds Fitness Machine Service (FTMS) support to older trainers that don't have native support for it.
-* Adds Zwift Protocol Service (ZPS) support to older trainers that don't have native support for it.
+* Adds Fitness Machine Service (FTMS) and Zwift Protocol Service (ZPS) support to older trainers that don't have native support for it.
 * Adds Virtual Shifting support, using a configurable drivetrain and wired or wireless gear shift controllers, to trainers that don't have native support for it.
 * It is configured by a simple companion app that runs on Windows, macOS, and Linux.
 * It runs on low-cost off-the-shelf hardware.
@@ -22,11 +21,9 @@ The following sections describe each feature in more detail.
 
 Most virtual cycling apps connect to the smart bike trainer via Bluetooth Low Energy (BLE) and use the BLE standard Fitness Machine Service (FTMS) and the Cycling Power Service (CPS) to interact with the trainer.
 
-BLE is ubiquitous, supported by all hardware devices where those virtual cycling apps run.
+BLE is ubiquitous, supported by all devices where those virtual cycling apps can run.  However, being a low-power wireless technology operating in the crowded 2.4 GHz band, BLE is subject to occasional connection drops due to a weak signal or to interference with other nearby devices operating in the same frequency band. This is not good when you are in the middle of a virtual cycling race!
 
-However, being a low-power wireless technology operating in the crowded 2.4 GHz band, BLE communications are subject to occasional connection drops due to either a weak signal or to interference with other nearby devices operating in the same 2.4 GHz band. This is not good when you are in the middle of a virtual cycling race!
-
-To address these issues, Wahoo Fitness ® developed the Direct Connect (DIRCON) protocol, that allows the virtual cycling app and the smart trainer to communicate over WiFi or wired Ethernet, instead of BLE.  Even though WiFi uses the same 2.4 GHz band as BLE, WiFi's 30-100 mW radio signal power is stronger than BLE's 1-6 mW, offering a more stable and faster connection.
+To address these issues, Wahoo Fitness ® developed the Direct Connect (DIRCON) protocol, which allows the virtual cycling app and the smart trainer to communicate over WiFi or wired Ethernet, instead of BLE.  Even though WiFi uses the same 2.4 GHz band as BLE, WiFi's 30-100 mW radio signal power is stronger than BLE's 1-6 mW, offering a more stable and faster connection.
 
 For an in-depth review of DIRCON, you can read [this](https://www.dcrainmaker.com/2021/01/wahoo-starts-shipping-kickr-2020-direct-connect-cable-hands-on-details.html) blog post by DC Rainmaker, or watch [this](https://youtu.be/XtIM5675dLo?si=B5nM_biNNlvfmuu2) video from Shane Miller.
 
@@ -94,7 +91,7 @@ Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Contr
 
 Before the Bluetooth SIG released the FTMS specification, some trainers (such as Tacx) allowed the use of FE-C over Bluetooth instead of ANT+ to control the trainer, and used CPS to report power and cadence.  Similarly, some early Wahoo trainers (such as the KICKR SNAP and KICKR V1) used a private extension to the CPS to control the trainer, instead of FE-C over BLE.
 
-**noble** can add support for FTMS to any old trainer that has no native support for it, but has support for either FE-C over BLE or the Wahoo extension to the CPS. This feature is useful, as it allows these legacy trainers to be used with virtual cycling apps which require FTMS, such as MyWhoosh.
+**noble** can add support for FTMS to any old trainer that has no native support for it, but that has support for either FE-C over BLE or the Wahoo extension to the CPS. This feature is useful, as it allows these legacy trainers to be used with virtual cycling apps which require FTMS, such as MyWhoosh.
 
 <br>
 
@@ -104,7 +101,7 @@ Before the Bluetooth SIG released the FTMS specification, some trainers (such as
 
 # 6. Virtual Shifting
 
-Virtual shifting was originally intoduced in high-end smart bikes, such as the Wattbike Atom (2017), the Tacx Neo Bike (2019), and the Wahoo KICKR Bike (2019).  But the feature was popularized in late 2023 when Zwift introduced its "Hub One" indoor trainer, with the CLICK controller and the single sprocket "Zwift Cog".  
+Virtual shifting was originally intoduced in high-end smart bikes, such as the Wattbike Atom (2017), the Tacx Neo Bike (2019), and the Wahoo KICKR Bike (2019).  But the feature was popularized in late 2023 when Zwift introduced its "Hub One" indoor trainer, with the CLICK controller and the single-sprocket "Zwift Cog".  
 
 More recently Zwift licensed its technology to other indoor trainer vendors, which incorporated it in their "Zwift Ready" models, such as the Wahoo KICKR CORE V2, Tacx Neo 2T, Elite Justo, etc.
 
