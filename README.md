@@ -60,7 +60,7 @@ DIRCON uses Multicast DNS (mDNS) to advertise itself on the local network using 
 
 <br>
 
-![mDiscover mDNS browser app](./assets/User-Guide/SS-01.png)
+![mDiscover mDNS browser app](./assets/SS-01.png)
 
 <br>
 
@@ -84,13 +84,13 @@ The screenshot below shows the Device Configuration window of the **noble** Comp
 
 <br>
 
-![**noble** Companion app's Device Config window](./assets/User-Guide/SS-02.png)
+![**noble** Companion app's Device Config window](./assets/SS-02.png)
 
 <br>
 
 # 4. Fitness Machine Service
 
-Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and driver in order to use it.
+Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and to install a driver in order to use it.
 
 Before the Bluetooth SIG released the FTMS specification, some trainers (such as Tacx) allowed the use of FE-C over Bluetooth instead of ANT+ to control the trainer, and used CPS to report power and cadence.  Similarly, some early Wahoo trainers (such as the KICKR SNAP and KICKR V1) used a private extension to the CPS to control the trainer, instead of FE-C over BLE.
 
@@ -138,7 +138,7 @@ The screenshot below shows the Safari browser on an iPhone, connected to **noble
 
 <br>
 
-![Gear shifting using Safari browser on iPhone](./assets/User-Guide/SS-04.png)
+![Gear shifting using Safari browser on iPhone](./assets/SS-04.png)
 
 <br>
 
@@ -157,7 +157,7 @@ The screenshot below shows the **noble** Companion app running on Windows 11, wi
 
 <br>
 
-![**noble** Companion app](./assets/User-Guide/**noble**-Companion-App-on-Win11.png)
+![**noble** Companion app](./assets/**noble**-Companion-App-on-Win11.png)
 
 <br>
 
@@ -182,23 +182,23 @@ The screenshots below show several popular virtual cycling apps using **noble** 
 
 <br>
 
-![FulGaz on AppleTV](./assets/User-Guide/FulGaz+**noble**.png)
+![FulGaz on AppleTV](./assets/FulGaz+**noble**.png)
 
 <br>
 
-![MyWhoosh on macOS](./assets/User-Guide/MyWhoosh+**noble**.png)
+![MyWhoosh on macOS](./assets/MyWhoosh+**noble**.png)
 
 <br>
 
-![RealVelo on Windows 11](./assets/User-Guide/RealVelo+**noble**.png)
+![RealVelo on Windows 11](./assets/RealVelo+**noble**.png)
 
 <br>
 
-![Rouvy on Windows 11](./assets/User-Guide/Rouvy+**noble**.png)
+![Rouvy on Windows 11](./assets/Rouvy+**noble**.png)
 
 <br>
 
-![Zwift on Windows 11](./assets/User-Guide/Zwift+**noble**.png)
+![Zwift on Windows 11](./assets/Zwift+**noble**.png)
 
 <br>
 
