@@ -90,7 +90,7 @@ The screenshot below shows the Device Configuration window of the **noble** Comp
 
 # 4. Fitness Machine Service
 
-Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and to install a driver in order to use it.
+Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and to install a driver, in order to use it.
 
 Before the Bluetooth SIG released the FTMS specification, some trainers (such as Tacx) allowed the use of FE-C over Bluetooth instead of ANT+ to control the trainer, and used CPS to report power and cadence.  Similarly, some early Wahoo trainers (such as the KICKR SNAP and KICKR V1) used a private extension to the CPS to control the trainer, instead of FE-C over BLE.
 
@@ -131,6 +131,7 @@ It is important to note that **noble**'s virtual shifting feature is totally tra
 The gear shifting can be done in multiple ways:
 
 * Using the [CYCPLUS BC2](https://www.cycplus.com/products/bc2-shifter) or the [ThinkRider VS200](https://thinkrider.com/products/vs-200-virtual-shifting-controller) controllers.
+* Using a pair of hardwired mini push-buttons. 
 * Using a web browser connected to the **noble** device.
 * Using the **noble** Companion app.
 
@@ -157,7 +158,7 @@ The screenshot below shows the **noble** Companion app running on Windows 11, wi
 
 <br>
 
-![**noble** Companion app](./assets/**noble**-Companion-App-on-Win11.png)
+![**noble** Companion app](./assets/noBLE-Companion-App-on-Win11.png)
 
 <br>
 
@@ -182,23 +183,23 @@ The screenshots below show several popular virtual cycling apps using **noble** 
 
 <br>
 
-![FulGaz on AppleTV](./assets/FulGaz+**noble**.png)
+![FulGaz on AppleTV](./assets/FulGaz+noBLE.png)
 
 <br>
 
-![MyWhoosh on macOS](./assets/MyWhoosh+**noble**.png)
+![MyWhoosh on macOS](./assets/MyWhoosh+noBLE.png)
 
 <br>
 
-![RealVelo on Windows 11](./assets/RealVelo+**noble**.png)
+![RealVelo on Windows 11](./assets/RealVelo+noBLE.png)
 
 <br>
 
-![Rouvy on Windows 11](./assets/Rouvy+**noble**.png)
+![Rouvy on Windows 11](./assets/Rouvy+noBLE.png)
 
 <br>
 
-![Zwift on Windows 11](./assets/Zwift+**noble**.png)
+![Zwift on Windows 11](./assets/Zwift+noBLE.png)
 
 <br>
 
