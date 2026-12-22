@@ -97,6 +97,48 @@ Before the Bluetooth SIG released the FTMS specification, some trainers (such as
 
 # 5. Zwift Protocol Service
 
+Zwift developed the Zwift Protocol Service (ZPS) as an alternative to FTMS, mainly to support the virtual shifting and steering features of the Zwift Game app, using its CLICK and Play controllers.  Then Zwift licensed the protocol to other bike trainer manufacturers, which incorporated this feature in their "Zwift-Ready" models.  
+
+The table below shows the list of "Zwift-Ready" trainers as of the time of this writing:
+
+
+| Brand | Model | Notes |
+|---|---|---|
+| Elite | Avanti | Firmware update on older units |
+| Elite | Direto | Firmware update |
+| Elite | Direto X | Firmware update |
+| Elite | Direto XR | Firmware update on older units |
+| Elite | Direto XR-T | Firmware update |
+| Elite | Justo | Firmware update |
+| Elite | Justo 2 | Firmware update on older units |
+| Elite | Rivo | |
+| Elite | Suito | Firmware update |
+| Elite | Suito-T | Firmware update |
+| JetBlack | Victory | |
+| JetBlack | Volt V2 | Firmware update; not Volt V1 |
+| Magene | T500 | Sold only in China |
+| Magene | T600 | Sold only in China |
+| Tacx (Garmin) | NEO 2 | Firmware update |
+| Tacx (Garmin) | NEO 2SE | Firmware update |
+| Tacx (Garmin) | NEO 2T | Firmware update on older units |
+| Tacx (Garmin) | NEO 3M | Firmware update on older units |
+| Tacx (Garmin) | Nēra | |
+| Van Rysel | D100 | UK/EU only; no cadence sensor |
+| Van Rysel | D500 | Newer version only |
+| Van Rysel | HT RCR | UK/EU only |
+| Wahoo | KICKR v6 | v4 and v5 are not supported |
+| Wahoo | KICKR Move | |
+| Wahoo | KICKR CORE | |
+| Wahoo | KICKR CORE Zwift One | |
+| Wahoo | KICKR CORE 2 | |
+| Zwift | Hub Classic | Discontinued |
+| Zwift | Hub One | Discontinued |
+
+
+When **noble** is paired with a Zwift-Ready trainer, it simply bridges verbatim the ZPS messages exchanged between the app and the trainer.  
+
+But when **noble** is paired with a trainer that does not support ZPS, but supports FTMS, then the user has the option to have **noble** emulate the ZPS, using FTMS as its back-end. The emulation is good enough to make the app think it is connected to a real Zwift-Ready trainer, while **noble** dynamically maps the ZPS messages into the equivalent FTMS messages, including the virtual shifting feature, discussed in more detail in the next section.
+
 <br>
 
 # 6. Virtual Shifting
