@@ -28,4 +28,4 @@ The NX or NXRX suffix in the DevKit's name indicate the size (in megabytes) of t
 
 ---
 
-_Last Edited: 2026-12-24 21:58:09 UTC_ <!-- last-edited -->
+_Last Edited: 2026-12-24 23:45:21 UTC_ <!-- last-edited -->
