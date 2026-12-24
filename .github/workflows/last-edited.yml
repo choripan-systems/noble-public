@@ -1,0 +1,65 @@
+name: Update Last Edited tag
+
+on:
+  push:
+    branches: ['**']
+    paths: ['**.md']
+
+permissions:
+  contents: write
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref }}
+          fetch-depth: 0
+
+      - name: Stamp changed Markdown files and push
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Files added or modified by this push (deletions are skipped)
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git diff -z --name-only --diff-filter=AMR "$BEFORE" "$AFTER" -- '*.md' > /tmp/files
+          else
+            # New branch or force push: use the latest commit only
+            git diff-tree -z --root --no-commit-id --name-only -r --diff-filter=AMR "$AFTER" -- '*.md' > /tmp/files
+          fi
+
+          NOW="$(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+
+          # Retry in case someone else pushes while this job is running
+          for attempt in 1 2 3; do
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+
+            while IFS= read -r -d '' file; do
+              [ -f "$file" ] || continue
+              # Remove the old tag; $(...) also trims trailing blank lines
+              body="$(sed '/^_Last Edited: .*<!-- last-edited -->\r\?$/d' "$file")"
+              printf '%s\n\n_Last Edited: %s_ <!-- last-edited -->\n' "$body" "$NOW" > "$file"
+              git add -- "$file"
+            done < /tmp/files
+
+            if git diff --cached --quiet; then
+              echo "Nothing to update"
+              exit 0
+            fi
+
+            git commit -m "docs: update Last Edited tag [skip ci]"
+            if git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+          done
+
+          echo "Could not push after 3 attempts"
+          exit 1
