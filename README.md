@@ -5,7 +5,7 @@
 Below are some of **noble**'s main features:
 
 * Adds Direct Connect (DIRCON) support over WiFi.
-* Can bridge over DIRCON up to 3 external Bluetooth sensors: heart rate monitor, cadence, power meter.
+* Can bridge over DIRCON up to 3 external Bluetooth sensors, such as heart rate monitor, crank cadence, power meter.
 * Adds Fitness Machine Service (FTMS) and Zwift Protocol Service (ZPS) support to older trainers that don't have native support for it.
 * Adds Virtual Shifting support, using a configurable drivetrain and wired or wireless gear shift controllers, to trainers that don't have native support for it.
 * It is configured by a simple companion app that runs on Windows, macOS, and Linux.
