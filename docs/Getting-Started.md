@@ -7,5 +7,4 @@
 * [ESP32-C6-DevKitC-1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32c6/esp32-c6-devkitc-1/user_guide.html)
 * [ESP32-S3-DevKitC-1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html)
 
-
-_Last Edited: 2026-12-24 21:34:06 UTC_ <!-- last-edited -->
+_Last Edited: 2026-12-24 21:58:09 UTC_ <!-- last-edited -->
