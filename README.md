@@ -1,6 +1,6 @@
 # 1. Introduction
 
-**noble** is a device that can give a "new life" to your indoor bike trainer, by adding features to it that solve a few real-world problems.
+**noble** is a device that can give a "new life" to your indoor bike trainer, by adding features that solve a few real-world problems.
 
 Below are some of **noble**'s main features:
 
