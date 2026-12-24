@@ -1,6 +1,6 @@
 # 1. Introduction
 
-**noble** is a device that can give a "new life" to your indoor bike trainer, by adding features that solve a few real-world problems.
+**noble** is a simple device that can give a "new life" to your indoor bike trainer, by adding features that solve several real-world problems.
 
 Below are some of **noble**'s main features:
 
@@ -63,13 +63,13 @@ DIRCON uses Multicast DNS (mDNS) to advertise itself on the local network using 
 
 # 3. Bluetooth Sensor Bridging
 
-Some modern indoor trainers can bridge Bluetooth sensors. This is a useful feature because it reduces the number of simultaneous Bluetooth connections the virtual cycling app needs to handle.  This issue is particularly important when the virtual cycling app runs on an AppleTV 4K device, which supports only 2 simultaneous Bluetooth connections, one used to connect to the trainer and the other one typically used to connect to a heart rate monitor.
+Some modern indoor trainers can bridge Bluetooth sensors. This is a useful feature because it reduces the number of simultaneous Bluetooth connections the virtual cycling app needs to handle.  This issue is particularly important when the virtual cycling app runs on an [AppleTV 4K](https://www.apple.com/apple-tv-4k/) device, which supports only 2 simultaneous Bluetooth connections, one used to connect to the trainer and the other one typically used to connect to a heart rate monitor.
 
 **noble** can bridge up to 3 external Bluetooth sensors, **in addition** to the indoor trainer.  This allows you to fully utilize your gear, by pairing **noble** with a heart rate monitor, a crank cadence sensor, and a pedal power meter, all at once.  
 
 While all trainers report power, not all of them report cadence, such as on the older KICKR SNAP and KICKR V1 trainers.  And even when the trainer reports cadence, its value may not be accurate under some riding conditions.  That is the case with the KICKR V5, which reports inaccurate cadence values when the gear ratio is below 1:1, as when you are on the smaller 34T chainring and the largest 36t cassette.  Being able to bridge an accurate crank arm cadence sensor solves those problems.
 
-When cadence sensor bridging is enabled, **noble** will scan for and connect to a device that advertises the Bluetooth "Cycling Speed and Cadence Service" (CSCS).  It will use the data in the CSCS notifications either to insert or to replace the cadence data sent in the FTMS "Indoor Bike Data" or the CPS "Cycling Power Measurement notifications".
+When cadence sensor bridging is enabled, **noble** will scan for and connect to a device that advertises the Bluetooth "Cycling Speed and Cadence Service" (CSCS).  It will use the data in the CSCS notifications either to insert or to replace the cadence data sent in the FTMS "Indoor Bike Data" and in the CPS "Cycling Power Measurement notifications".
 
 When power sensor bridging is enabled, **noble** will scan for and connect to a device that advertises the Bluetooth "Cycling Power Service" (CPS). Once the scan is complete, **noble** queries the CPS devices it found (including the one in the trainer itlsef) and selects the "best" one to use to report the power data.  In most cases the best one is the external pedal or crank power meter device, as they tend to be more accurate and to support power balance.
 
@@ -77,7 +77,7 @@ When heart rate sensor bridging is enabled, **noble** will scan for and connect 
 
 In all cases, the Bluetooth services from the bridged devices are made available over DIRCON, thus reducing the number of simultaneous Bluetooth connections the virtual cycling app needs to handle.
 
-The screenshot below shows the Device Configuration window of the **noble** Companion app, where you can see the 4 Bluetooth devices **noble** is paired with: Wahoo KICKR used for trainer resistance, Favero Assioma power meter pedals used for power and cadence, Garmin HRM Dual used for heart rate, and CYCPLUS BC2 controller used for gear shifting:
+The screenshot below shows the Device Configuration window of the **noble Companion** app, where you can see the 4 Bluetooth devices **noble** is paired with: Wahoo KICKR used for trainer resistance, Favero Assioma power meter pedals used for power and cadence, Garmin HRM Dual used for heart rate, and CYCPLUS BC2 controller used for gear shifting:
 
 <br>
 
@@ -161,7 +161,7 @@ Virtual shifting offers several distinct benefits over traditional mechanical sh
 
 **noble** adds virtual shifting support to older indoor trainers that do not have native support for it.  And you can even use it with virtual cycling apps (such as FulGaz) which do not support virtual shifting themselves!
 
-**noble** supports several 2x12 and 1x12 drivetrains from Shimano and SRAM, plus the default 1x24 "Mixed Terrain" drivetrain used by the Zwift Game app.  
+**noble** supports several 2x12 and 1x12 drivetrains from Shimano and SRAM, plus the default 24-speed "Mixed Terrain" drivetrain used by the Zwift Game app.  
 
 The drivetrain type can be changed during the ride, and virtual shifting as a whole can also be enabled/disabled during the ride.
 
@@ -174,7 +174,7 @@ The gear shifting can be done in multiple ways:
 * Using a web browser connected to the **noble** device.
 * Using the **noble** Companion app.
 
-The screenshot below shows the Safari browser on an iPhone, connected to **noble**'s WebSock server.  Tapping on any of the buttons allows the user to up-shift or to down-shift either the chainring or the sprocket:
+The screenshot below shows the Safari browser on an iPhone, connected to **noble**'s web server.  Tapping on any of the buttons allows the user to up-shift or to down-shift either the chainring or the sprocket:
 
 <br>
 
@@ -184,14 +184,15 @@ The screenshot below shows the Safari browser on an iPhone, connected to **noble
 
 # 7. Companion App
 
-The **noble** Companion app is used to setup and manage a **noble** device.  The app currently runs on Windows, macOS, and Linux, and connects to the **noble** device via Bluetooth.
+The **noble Companion** app is used to setup and manage a **noble** device.  The app currently runs on Windows, macOS, and Linux, and connects to the **noble** device via Bluetooth.
 
 Below is a list of some of the things you can do with it:
 
-* Set the WiFi credentials to allow **noble** to connect to your home network
-* Enable optional features, such as BLE sensor bridging and virtual shifting
-* Perform virtual gear shifting during the ride
-* Dynamically adjust the Power Boost threshold and level during the activity
+* Set the WiFi credentials to allow **noble** to connect to your home network.
+* Enable optional features, such as BLE sensor bridging and virtual shifting.
+* Perform virtual gear shifting during the ride.
+* Dynamically adjust the Power Boost threshold and level during the activity.
+* Perform an Over-the-Air (OTA) firmware update.
 
 The screenshot below shows the **noble** Companion app running on Windows 11, with the app's main window showing 3 **noble** deices discovered over Bluetooth, and with the app connected to the **noble**-7C36 device:
 
