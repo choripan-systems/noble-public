@@ -45,8 +45,8 @@ jobs:
             while IFS= read -r -d '' file; do
               [ -f "$file" ] || continue
               # Remove the old tag; $(...) also trims trailing blank lines
-              body="$(sed '/^_Last Edited: .*<!-- last-edited -->\r\?$/d' "$file")"
-              printf '%s\n\n_Last Edited: %s_ <!-- last-edited -->\n' "$body" "$NOW" > "$file"
+              body="$(sed '/^Last Edited: .*<!-- last-edited -->\r\?$/d' "$file")"
+              printf '%s\n\nLast Edited: %s <!-- last-edited -->\n' "$body" "$NOW" > "$file"
               git add -- "$file"
             done < /tmp/files
 
