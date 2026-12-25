@@ -37,9 +37,13 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 # 2. Firmware
 
-You only need to download and manually flash the firmware once, when you set up a new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
+You only need to download and manually flash the firmware once, whenever you set up a new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
 
-The firmware image file uses the following format: "noble-<version>-<target>.zip" where <version> indicates the firmware version number, and <target> indicates the ESP32 target device: esp32c6 or esp32s3.
+The firmware image file uses the following format: 
+
+noble-_version_-_target_.zip 
+
+where _version_ indicates the firmware version number, and _target_ indicates the ESP32 target device: esp32c6 or esp32s3.
 
 The latest firmware image file can be downloaded from [here](https://github.com/choripan-systems/noble-public/tree/main/release).
 
