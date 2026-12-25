@@ -1,4 +1,4 @@
-# 1. Hardware
+# 1. Getting the Hardware
 
 **noble** runs on the popular and low-cost ESP32 System-on-a-Chip (SoC) developed by [Espressif](https://www.espressif.com/).  
 
@@ -35,7 +35,7 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 <br>
 
-# 2. Firmware
+# 2. Downloading the Firmware
 
 You only need to download and manually flash the firmware once, whenever you set up a new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
 
@@ -47,7 +47,15 @@ where _version_ indicates the firmware version number, and _target_ indicates th
 
 The latest firmware image file can be downloaded from [here](https://github.com/choripan-systems/noble-public/tree/main/firmware).
 
+Once you expand the zip archive you get the file noble-_version_-_target_.bin.
 
+<br>
+
+# 3. Flashing the Firmware
+
+The process of writing the firmware image into the DevKit's flash memory is referred to as "flashing".
+
+The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but not on Firefox.
 
 ---
 
