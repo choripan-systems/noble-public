@@ -20,11 +20,18 @@ While **noble** has also been tested on the entry-level ESP32-C3-MINI, this devi
 
 The NX or NXRX suffix in the DevKit's name indicate the size (in megabytes) of the flash memory (N) and the optional PSRAM (R). For example, the Waveshare ESP32-S3-DEV-KIT-N8R8 has 8 MB of flash memory and 8 MB of PSRAM.
 
+> [!TIP]
+> The same DevKit is usually available with or without the pin headers.  The version with pre-soldered pin headers is ideal to plug the DevKit into a "Solderless Breadboard", to prevent the pins from getting damaged of shorted. And as a bonus, the flat surface at the bottom of the breadboard can be used to affix the **noble** device to the body of the indoor trainer using adhesive "hook and loop" (Velcro) tape.
+
 > [!IMPORTANT]
 > Please pay attention to the following:
 > * **noble** will **NOT** work on the ESP32-S2 SoC, as this model lacks support for Bluetooth.
 > * **noble** requires a DevKit with at least 8 MB of flash memory.
+> * Whenever possible get a DevKit that uses a USB-C connector instead of a micro-USB connector.
 
+The DevKit operates off USB power, so you will need the right USB cable to connect the DevKit to a USB port that provides power, or to a USB charger block.  
+
+The initial flashing of the firmware requires a USB **data** cable, so avoid the basic **charging-only** USB cables.  A data cable is also required to view the log messages **noble** prints on the terminal, which can be very useful to debug any problems you may encounter.
 
 ---
 
