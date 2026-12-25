@@ -47,4 +47,4 @@ The latest firmware image file can be downloaded from [here](https://github.com/
 
 ---
 
-Last Edited: 2026-12-25 01:41:33 UTC <!-- last-edited -->
+Last Edited: 2026-12-25 01:45:04 UTC <!-- last-edited -->
