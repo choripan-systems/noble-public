@@ -1,4 +1,4 @@
-# 1. Required Hardware
+# 1. Hardware
 
 **noble** runs on the popular and low-cost ESP32 System-on-a-Chip (SoC) developed by [Espressif](https://www.espressif.com/).  
 
@@ -32,6 +32,18 @@ The NX or NXRX suffix in the DevKit's name indicate the size (in megabytes) of t
 The DevKit operates off USB power, so you will need the right USB cable to connect the DevKit to a USB port that provides power, or to a USB charger block.  
 
 The initial flashing of the firmware requires a USB **data** cable, so avoid the basic **charging-only** USB cables.  A data cable is also required to view the log messages **noble** prints on the terminal, which can be very useful to debug any problems you may encounter.
+
+<br>
+
+# 2. Firmware
+
+You only need to download and manually flash the firmware once, when you set up a new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
+
+The firmware image file uses the following format: "noble-<version>-<target>.zip" where <version> indicates the firmware version number, and <target> indicates the ESP32 target device: esp32c6 or esp32s3.
+
+The latest firmware image file can be downloaded from [here](https://github.com/choripan-systems/noble-public/tree/main/release).
+
+
 
 ---
 
