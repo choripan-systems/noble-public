@@ -59,4 +59,4 @@ The easiest way to flash the firmware is by using the [ESP Web Tool](https://esp
 
 ---
 
-Last Edited: 2026-12-25 01:52:31 UTC <!-- last-edited -->
+Last Edited: 2026-12-25 03:43:24 UTC <!-- last-edited -->
