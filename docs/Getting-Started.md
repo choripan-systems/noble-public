@@ -2,11 +2,11 @@
 
 **noble** runs on the popular and low-cost ESP32 System-on-a-Chip (SoC) developed by [Espressif](https://www.espressif.com/).  
 
-The ESP32 SoC is available in multiple "flavors", each one supporting different features.  At this time **noble** is supported only on the ESP32-C6 and the ESP32-S3.  
+The ESP32 SoC is available in multiple "flavors", each one supporting different features.  At this time **noble** is supported **only** on the ESP32-C6 and the ESP32-S3.  
 
 While **noble** has also been tested on the entry-level ESP32-C3-MINI, this device has limited free memory left to accommodate new firmware features, hence it is not recommended.
 
-**noble** has been tested on the following Development Kits (DevKits), which can be purchased on-line from Amazon or from a dedicated electronic parts supplier such as [DigiKey](https://www.digikey.com/) or [Mouser](https://www.mouser.com/):
+**noble** has been tested on the following Development Kits (DevKits), which can be purchased on-line from Amazon, AliExpress, or from a dedicated electronic parts supplier such as [DigiKey](https://www.digikey.com/) or [Mouser](https://www.mouser.com/):
 
 **ESP32-C6**
 
