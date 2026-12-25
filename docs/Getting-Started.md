@@ -4,7 +4,7 @@
 
 The ESP32 SoC is available in multiple "flavors", each one supporting different features.  At this time **noble** is supported **only** on the ESP32-C6 and the ESP32-S3.  
 
-While **noble** has also been tested on the entry-level ESP32-C3-MINI, this device has limited free memory left to accommodate new firmware features, hence it is not recommended.
+While **noble** has also been tested on the ESP32-C3-MINI, this device has limited free memory left to accommodate new firmware features, hence it is not recommended.
 
 **noble** has been tested on the following Development Kits (DevKits), which can be purchased on-line from Amazon, AliExpress, or from a dedicated electronic parts supplier such as [DigiKey](https://www.digikey.com/) or [Mouser](https://www.mouser.com/):
 
@@ -37,7 +37,7 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 # 2. Downloading the Firmware
 
-You only need to download and manually flash the firmware once, whenever you set up a new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
+You only need to download and manually install the firmware just once, whenever you set up a brand new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
 
 The firmware image file uses the following format: 
 
@@ -56,6 +56,9 @@ Once you expand the zip archive you get the file noble-_version_-_target_.bin.
 The process of writing the firmware image into the DevKit's flash memory is referred to as "flashing".
 
 The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but not on Firefox.
+
+In the following example we flash the firmware version 26.12.24 on an ESP32-C6 DevKit.
+
 
 ---
 
