@@ -35,4 +35,4 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 ---
 
-_Last Edited: 2026-12-24 23:45:21 UTC_ <!-- last-edited -->
+_Last Edited: 2026-12-25 00:20:52 UTC_ <!-- last-edited -->
