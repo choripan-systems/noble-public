@@ -1,6 +1,6 @@
 **noble** is a simple device that "increases the IQ" of your smart bike trainer.
 
-It is a DIY project in which the user acquires the required hardware and installs the supplied firmware to create a working device.
+It is a DIY project in which the user acquires the required hardware and installs the supplied firmware to create a working unit.
 
 This public repository contains everything you need to build, configure, and use, a **noble** device.
 
