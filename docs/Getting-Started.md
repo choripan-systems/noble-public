@@ -29,15 +29,15 @@ The NX or NXRX suffix in the DevKit's name indicate the size (in megabytes) of t
 > * **noble** requires a DevKit with at least 8 MB of flash memory.
 > * Whenever possible get a DevKit that uses a USB-C connector instead of a micro-USB connector.
 
-The DevKit operates off USB power, so you will need the right USB cable to connect the DevKit to a USB port that provides power, or to a USB charger block.  
+The DevKit operates off USB power, so you will need the right USB cable to connect the DevKit to either a USB port that provides power, or to a USB charger block.  
 
 The initial flashing of the firmware requires a USB **data** cable, so avoid the basic **charging-only** USB cables.  A data cable is also required to view the log messages **noble** prints on the terminal, which can be very useful to debug any problems you may encounter.
 
-If you want to use mechanical buttons to perform the gear shifting, you will need a set of normally open mini push-buttons, such as the one shown below:
+If you want to use mechanical buttons to perform the gear shifting, you will need a set of normally open mini push buttons, such as the one shown below:
 
 ![Gear shift mini push button](../assets/gear-shift-mini-push-button.png)
 
-Make sure to buy them with a cable length long enough for the size of your handlebars.
+It is recommended to affix the buttons to the hood of the mechanical shifters, so make sure to buy buttons with a cable length long enough for the size of your handlebars.
 
 <br>
 
