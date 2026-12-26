@@ -1,6 +1,8 @@
 **noble** is a simple device that increases the IQ of your smart indoor trainer.
 
-This public repository (repo) contains everything you need to build, configure, and use, a **noble** device.
+It is a DIY project in which the user acquires the required hardware and installs the supplied firmware to create a working device.
+
+This public repository contains everything you need to build, configure, and use, a **noble** device.
 
 [Getting-Started](./docs/Getting-Started.md) describes how to build the **noble** device.
 
