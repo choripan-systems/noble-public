@@ -1,12 +1,16 @@
-**noble** is a simple device that increases the IQ of your smart indoor trainer.
+**noble** is a simple device that "increases the IQ" of your smart bike trainer.
 
 It is a DIY project in which the user acquires the required hardware and installs the supplied firmware to create a working device.
 
 This public repository contains everything you need to build, configure, and use, a **noble** device.
 
+Alternatively, the user can purchase a pre-built **noble** device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys-info@icloud.com?subject=How%20to%20purchase%20a%20pre-built%20noble%20device) for the details.
+
 [Getting-Started](./docs/Getting-Started.md) describes how to build the **noble** device.
 
 [User-Guide](./docs/User-Guide.md) describes in detail all the features supported by **noble**.
+
+[Troubleshooting-Guide](./docs/Troubleshooting-Guide.md) contains information about common issues and their solution.
 
 ---
 
