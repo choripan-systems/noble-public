@@ -43,7 +43,9 @@ If you want to use mechanical buttons to perform the gear shifting, you will nee
 
 <img src="../assets/gear-shift-mini-push-button.png" alt="Gear shifting mini push button" width="400">
 
-It is recommended to affix the buttons to the hood of the mechanical shifters, so make sure to buy buttons with a cable length long enough for the size of your handlebars.
+You need at least two push buttons, one to up-shift and the other one to down-shift.  If you plan to use a 2x12 virtual drivetrain, you can get a second pair of push buttons to change the front gear (chainring), while using the other pair to change the rear gear (cog).
+
+It is recommended to affix the buttons to the hood of the mechanical shifters on the bike, so make sure to buy buttons with a cable length long enough for the size of your handlebars.
 
 <br>
 
@@ -67,9 +69,9 @@ Once you expand the zip archive you get the file noble-_version_-_target_.bin.
 
 The process of writing the firmware image into the DevKit's flash memory is referred to as "flashing".
 
-The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on Safari or Firefox.
+The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing the ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on the Safari or Firefox browsers.
 
-In the following example we flash the firmware version 26.12.24 on an ESP32-C6 DevKit.
+In the following example we flash firmware version 26.12.24 on an ESP32-C6 DevKit using Chrome running on Windows 11.
 
 
 ---
