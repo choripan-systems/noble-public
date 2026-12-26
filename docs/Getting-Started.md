@@ -43,6 +43,8 @@ If you want to use mechanical buttons to perform the gear shifting, you will nee
 
 ![Gear shift mini push button](../assets/gear-shift-mini-push-button.png)
 
+<img src="../assets/gear-shift-mini-push-button.png" alt="Gear shifting mini push button" width="200">
+
 It is recommended to affix the buttons to the hood of the mechanical shifters, so make sure to buy buttons with a cable length long enough for the size of your handlebars.
 
 <br>
