@@ -33,6 +33,12 @@ The DevKit operates off USB power, so you will need the right USB cable to conne
 
 The initial flashing of the firmware requires a USB **data** cable, so avoid the basic **charging-only** USB cables.  A data cable is also required to view the log messages **noble** prints on the terminal, which can be very useful to debug any problems you may encounter.
 
+If you want to use mechanical buttons to perform the gear shifting, you will need a set of normally open mini push-buttons, such as the one shown below:
+
+[Gear shift mini push button](./assets/gear-shift-mini-push-button.png)
+
+Make sure to buy them with a cable length long enough for the size of your handlebars.
+
 <br>
 
 # 2. Downloading the Firmware
