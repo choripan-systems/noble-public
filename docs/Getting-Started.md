@@ -18,7 +18,13 @@ While **noble** has also been tested on the ESP32-C3-MINI, this device has limit
 * [Espressif ESP32-S3-DevKitC-1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html)
 * [Waveshare ESP32-S3-DEV-KIT-N8R8](https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8)
 
-The NX or NXRX suffix in the DevKit's name indicate the size (in megabytes) of the flash memory (N) and the optional PSRAM (R). For example, the Waveshare ESP32-S3-DEV-KIT-N8R8 has 8 MB of flash memory and 8 MB of PSRAM.
+The NX or NXRX suffix in the DevKit's name indicates the size (in megabytes) of the flash memory (N) and the optional PSRAM (R). For example, the Waveshare ESP32-S3-DEV-KIT-N8R8 has 8 MB of flash memory and 8 MB of PSRAM.
+
+Notice that the U suffix in the DevKit's name indicates that the device requires an external antenna for WiFi and Bluetooth communication. 
+
+![ESP32-S3-DEV-KIT-N16R8-U](../assets/ESP32-S3-DEV-KIT-N16R8-U.png)
+
+While in most cases the DevKit's built-in antenna works well, the higher gain of an external antenna can be useful to operate the **noble** device in environments that have a weak WiFi signal.
 
 > [!TIP]
 > The same DevKit is usually available with or without the pin headers.  The version with pre-soldered pin headers is ideal to plug the DevKit into a "Solderless Breadboard", to prevent the pins from getting damaged of shorted. And as a bonus, the flat surface at the bottom of the breadboard can be used to affix the **noble** device to the body of the indoor trainer using adhesive "hook and loop" (Velcro) tape.
