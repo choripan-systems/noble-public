@@ -74,4 +74,4 @@ In the following example we flash the firmware version 26.12.24 on an ESP32-C6 D
 
 ---
 
-Last Edited: 2026-12-26 22:25:35 UTC <!-- last-edited -->
+Last Edited: 2026-12-26 22:27:18 UTC <!-- last-edited -->
