@@ -35,7 +35,7 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 If you want to use mechanical buttons to perform the gear shifting, you will need a set of normally open mini push-buttons, such as the one shown below:
 
-![Gear shift mini push button](./assets/gear-shift-mini-push-button.png)
+![Gear shift mini push button](../assets/gear-shift-mini-push-button.png)
 
 Make sure to buy them with a cable length long enough for the size of your handlebars.
 
