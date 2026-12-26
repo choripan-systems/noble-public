@@ -67,7 +67,7 @@ Once you expand the zip archive you get the file noble-_version_-_target_.bin.
 
 The process of writing the firmware image into the DevKit's flash memory is referred to as "flashing".
 
-The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but not on Firefox.
+The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on Safari or Firefox.
 
 In the following example we flash the firmware version 26.12.24 on an ESP32-C6 DevKit.
 
