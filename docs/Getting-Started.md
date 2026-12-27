@@ -18,13 +18,13 @@ While **noble** can also run on the ESP32-C3-MINI, this device has limited free 
 * [Espressif ESP32-S3-DevKitC-1](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/index.html)
 * [Waveshare ESP32-S3-DEV-KIT-N8R8](https://docs.waveshare.com/ESP32-S3-DEV-KIT-N8R8)
 
-These DevKits can be purchased on-line from Amazon, AliExpress, or from a dedicated electronic parts supplier such as [DigiKey](https://www.digikey.com/) or [Mouser](https://www.mouser.com/)
+These DevKits can be purchased on-line from Amazon, AliExpress, or from a dedicated electronic parts supplier such as [DigiKey](https://www.digikey.com/) or [Mouser](https://www.mouser.com/).
 
 The NX or NXRX suffix in the DevKit's name indicates the size (in megabytes) of the flash memory (N) and the optional PSRAM (R). For example, the Waveshare ESP32-S3-DEV-KIT-N16R8 has 16 MB of flash memory and 8 MB of PSRAM.
 
 Notice that the U suffix in the DevKit's name indicates that the device requires an external antenna for WiFi and Bluetooth communication. 
 
-![ESP32-S3-DEV-KIT-N16R8-U](../Getting-Started/assets/ESP32-S3-DEV-KIT-N16R8-U.png)
+<img src="../assets/Getting-Started/ESP32-S3-DEV-KIT-N16R8-U.png" alt="ESP32-S3-DEV-KIT-N16R8-U" width="400">
 
 While in most cases the DevKit's built-in antenna works well, the higher gain of an external antenna can be useful to operate the **noble** device in environments that have a weak WiFi signal.
 
