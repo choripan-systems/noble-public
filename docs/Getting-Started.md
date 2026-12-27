@@ -102,7 +102,7 @@ Navigate to the folder where you extracted the firmware, select the correspondin
 
 <img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="600">
 
-In the Output window at the bottom of the page you can see rolling log messages showing the progress.  The flashing process should take just over a minute to complete.  If everything worked OK, you should see the following messages in the Output window:
+In the Output window at the bottom of the page you can see scrolling log messages showing the progress.  The flashing process should take just over a minute to complete.  If everything worked OK, you should see the following messages in the Output window:
 
 <img src="../assets/Getting-Started/esp-web-tool-5.png" alt="ESP Web Tool main page" width="600">
 
