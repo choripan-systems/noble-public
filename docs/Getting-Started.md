@@ -92,11 +92,13 @@ Using Chrome open the ESP Web Tool app. The page should look as show below:
 
 <img src="../assets/Getting-Started/esp-web-tool-1.png" alt="ESP Web Tool main page" width="600">
 
-Press the ![Static Badge](../assets/Getting-Started/connect-green-static-badge.svg) button. A list of available serial devices should pop up. Select the DevKit's serial device and press the ![Static Badge](../assets/Getting-Started/connect-brown-static-badge.svg) button:
+Press the ![Static Badge](../assets/Getting-Started/connect-green-static-badge.svg) button. A list of available serial devices should pop up. Select the DevKit's serial device (COM10 in this example) and press the ![Static Badge](../assets/Getting-Started/connect-brown-static-badge.svg) button:
 
 <img src="../assets/Getting-Started/esp-web-tool-2.png" alt="Connect to the DevKit's serial port device" width="600">
 
 ## 3.3 Select the firmware image file
+
+Navigate to the folder where you extracted the firmware, select the corresponding .bin file, and press the ![Static Badge](../assets/Getting-Started/program-green-static-badge.svg) button to start the flashing.
 
 <img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="600">
 
