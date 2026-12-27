@@ -107,4 +107,4 @@ button. A list of available serial devices should pop up. Select the DevKit's se
 
 ---
 
-Last Edited: 2026-12-27 18:23:47 UTC <!-- last-edited -->
+Last Edited: 2026-12-27 18:44:00 UTC <!-- last-edited -->
