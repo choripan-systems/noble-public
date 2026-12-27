@@ -105,4 +105,4 @@ Navigate to the folder where you extracted the firmware, select the correspondin
 
 ---
 
-Last Edited: 2026-12-27 19:17:25 UTC <!-- last-edited -->
+Last Edited: 2026-12-27 19:25:51 UTC <!-- last-edited -->
