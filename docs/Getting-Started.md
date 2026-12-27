@@ -90,15 +90,15 @@ If you do not see your DevKit's device in this list, and the red LED on the DevK
 
 Using Chrome open the ESP Web Tool app. The page should look as show below:
 
-<img src="../assets/Getting-Started/esp-web-tool-1.png" alt="ESP Web Tool main page" width="400">
+<img src="../assets/Getting-Started/esp-web-tool-1.png" alt="ESP Web Tool main page" width="600">
 
 Press the CONNECT button. A list of available serial devices should pop up. Select the DevKit's serial device and press OK:
 
-<img src="../assets/Getting-Started/esp-web-tool-2.png" alt="Connect to the DevKit's serial port device" width="400">
+<img src="../assets/Getting-Started/esp-web-tool-2.png" alt="Connect to the DevKit's serial port device" width="600">
 
 ## 3.3 Select the firmware image file
 
-<img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="400">
+<img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="600">
 
 
 ---
