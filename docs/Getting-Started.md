@@ -103,4 +103,4 @@ Press the CONNECT button. A list of available serial devices should pop up. Sele
 
 ---
 
-Last Edited: 2026-12-27 18:12:13 UTC <!-- last-edited -->
+Last Edited: 2026-12-27 18:20:58 UTC <!-- last-edited -->
