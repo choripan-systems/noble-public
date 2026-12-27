@@ -24,7 +24,7 @@ The NX or NXRX suffix in the DevKit's name indicates the size (in megabytes) of 
 
 Notice that the U suffix in the DevKit's name indicates that the device requires an external antenna for WiFi and Bluetooth communication. 
 
-![ESP32-S3-DEV-KIT-N16R8-U](../assets/ESP32-S3-DEV-KIT-N16R8-U.png)
+![ESP32-S3-DEV-KIT-N16R8-U](../Getting-Started/assets/ESP32-S3-DEV-KIT-N16R8-U.png)
 
 While in most cases the DevKit's built-in antenna works well, the higher gain of an external antenna can be useful to operate the **noble** device in environments that have a weak WiFi signal.
 
@@ -43,9 +43,9 @@ The initial flashing of the firmware requires a USB **data** cable, so avoid the
 
 If you want to use mechanical buttons to perform the gear shifting, you will need a set of normally open mini push buttons, such as the one shown below:
 
-<img src="../assets/gear-shift-mini-push-button.png" alt="Gear shifting mini push button" width="400">
+<img src="../assets/Getting-Started/gear-shift-mini-push-button.png" alt="Gear shifting mini push button" width="400">
 
-You need at least two push buttons, one to up-shift and the other one to down-shift.  If you plan to use a 2x12 virtual drivetrain, you can get a second pair of push buttons to change the front gear (chainring), while using the other pair to change the rear gear (cog).
+You need at least two push buttons, one to up-shift and the other one to down-shift.  If you plan to use a 2x12 virtual drivetrain, you can get a second pair of push buttons so that one set can be used to shift the front gear (chainring) and the other pair to shift the rear gear (cog).
 
 It is recommended to affix the buttons to the hood of the mechanical shifters on the bike, so make sure to buy buttons with a cable length long enough for the size of your handlebars.
 
@@ -53,7 +53,7 @@ It is recommended to affix the buttons to the hood of the mechanical shifters on
 
 # 2. Downloading the Firmware
 
-You only need to download and manually install the firmware just once, whenever you set up a brand new **noble** device.  Once the firmware is installed, future firmware updates are triggered using the companion app, and handled by **noble** itself.
+You only need to download and manually install the firmware once, whenever you set up a brand new **noble** device.  Once the firmware is up and running, future firmware updates are performed using the **noble companion** app, and handled by the **noble** device itself. This process is referred to as an Over-the-Air (OTA) update.
 
 The firmware image file uses the following format: 
 
@@ -63,7 +63,7 @@ where _version_ indicates the firmware version number, and _target_ indicates th
 
 The latest firmware image file can be downloaded from [here](https://github.com/choripan-systems/noble-public/tree/main/firmware).
 
-Once you expand the zip archive you get the file noble-_version_-_target_.bin.
+Once you expand the zip archive you get the file noble-_version_-_target_.bin, containing the actual binary image.
 
 <br>
 
@@ -71,9 +71,34 @@ Once you expand the zip archive you get the file noble-_version_-_target_.bin.
 
 The process of writing the firmware image into the DevKit's flash memory is referred to as "flashing".
 
-The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/).  At the time of this writing the ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on the Safari or Firefox browsers.
+The easiest way to flash the firmware is by using the [ESP Web Tool](https://esptool.spacehuhn.com/) developed by Spacehuhn.  
 
-In the following example we flash firmware version 26.12.24 on an ESP32-C6 DevKit using Chrome running on Windows 11.
+> [!NOTE]
+> At the time of this writing the ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on Safari or Firefox, as those browsers do not support the required Web Serial API.
+
+In the following example we flash firmware version 26.12.27 onto an ESP32-C6 DevKit using the Chrome browser running on a Windows 11 laptop.
+
+## 3.1 Plug in the DevKit
+
+When you plug in the DevKit into a USB port using the proper data cable, the computer will recognize it as a generic "serial port device".  In Windows you can see this device using the Device Manager app, as shown below:
+
+<img src="../assets/Getting-Started/win11-device-manager.png" alt="Windows 11 Device Manager" width="400">
+
+If you do not see your DevKit's device in this list, and the red LED on the DevKit is lit up indicating that the board is getting power, then it is likely that the USB cable used is a **power-only** cable instead of a **data** cable.
+
+## 3.2 Open the ESP Web Tools page
+
+Using Chrome open the ESP Web Tool app. The page should look as show below:
+
+<img src="../assets/Getting-Started/esp-web-tool-1.png" alt="ESP Web Tool main page" width="400">
+
+Press the CONNECT button. A list of available serial devices should pop up. Select the DevKit's serial device and press OK:
+
+<img src="../assets/Getting-Started/esp-web-tool-2.png" alt="Connect to the DevKit's serial port device" width="400">
+
+## 3.3 Select the firmware image file
+
+<img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="400">
 
 
 ---
