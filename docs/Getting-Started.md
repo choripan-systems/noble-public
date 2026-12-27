@@ -92,7 +92,7 @@ Using Chrome open the ESP Web Tool app. The page should look as show below:
 
 <img src="../assets/Getting-Started/esp-web-tool-1.png" alt="ESP Web Tool main page" width="600">
 
-Press the ![CONNECT](../assets/Getting-Started/connect-green-static-badge.svg) button. A list of available serial devices should pop up. Select the DevKit's serial device and press OK:
+Press the ![Static Badge](../assets/Getting-Started/connect-green-static-badge.svg) button. A list of available serial devices should pop up. Select the DevKit's serial device and press OK:
 
 <img src="../assets/Getting-Started/esp-web-tool-2.png" alt="Connect to the DevKit's serial port device" width="600">
 
