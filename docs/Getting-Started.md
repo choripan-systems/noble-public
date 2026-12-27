@@ -110,4 +110,4 @@ To reset the DevKit so that it reboots running the **noble** firmware, simply pr
 
 ---
 
-Last Edited: 2026-12-27 19:29:47 UTC <!-- last-edited -->
+Last Edited: 2026-12-27 19:44:04 UTC <!-- last-edited -->
