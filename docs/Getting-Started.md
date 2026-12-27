@@ -76,7 +76,7 @@ The easiest way to flash the firmware is by using the [ESP Web Tool](https://esp
 > [!NOTE]
 > At the time of this writing the ESP Web Tool is supported on the Microsoft Edge, Google Chrome, and Opera browsers, but **not** on Safari or Firefox, as those browsers do not support the required Web Serial API.
 
-In the following example we flash firmware version 26.12.27 onto an ESP32-C6 DevKit using the Chrome browser running on a Windows 11 laptop.
+In the following example we flash firmware version 26.12.23 onto an ESP32-C6 DevKit using the Chrome browser running on a Windows 11 laptop.
 
 ## 3.1 Plug in the DevKit
 
@@ -102,6 +102,7 @@ Navigate to the folder where you extracted the firmware, select the correspondin
 
 <img src="../assets/Getting-Started/esp-web-tool-3.png" alt="Connect to the DevKit's serial port device" width="600">
 
+The flashing process should take about a minute to complete.
 
 ---
 
