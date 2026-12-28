@@ -12,4 +12,4 @@ Similarly, when **noble** is paired with a pedal power meter that is more accura
 
 ---
 
-Last Edited: 2026-12-25 01:42:17 UTC <!-- last-edited -->
+Last Edited: 2026-12-28 19:47:31 UTC <!-- last-edited -->
