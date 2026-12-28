@@ -10,4 +10,6 @@ For example, when **noble** is paired with an old bike trainer that does not rep
 
 Similarly, when **noble** is paired with a pedal power meter that is more accurate than the trainer's built-in power meter, **noble** can **replace** the power value in the notifications sent by the trainer, with the data received in the notifications from the pedal power meter. 
 
-Last Edited: 2026-12-28 19:43:44 UTC <!-- last-edited -->
+---
+
+Last Edited: 2026-12-25 01:42:17 UTC <!-- last-edited -->
