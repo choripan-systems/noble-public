@@ -7,7 +7,9 @@ This public repository contains all the information you need to build, configure
 > [!TIP]
 > Users intimidated by the idea of building their own device can purchase a pre-built **noble** device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys-info@icloud.com?subject=How%20to%20purchase%20a%20pre-built%20noble%20device) for the details.
 
-Detailed information about the project can be found in the following documents: 
+Detailed information about the project can be found in the following documents:
+
+[Overview](./docs/Overview.md) describes **noble** and its features. You should read this doc first.
 
 [Getting-Started](./docs/Getting-Started.md) describes how to build the **noble** device.
 
