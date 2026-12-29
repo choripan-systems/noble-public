@@ -27,7 +27,7 @@ Below is a list of **noble**'s main features:
 * It can update its firmware over the Internet.
 * It runs off USB power.
 
-Once it is configured, **noble** operates as a standalone device, requiring no user intervation.  When powered up, it goes through the following steps:
+Once it is configured, **noble** operates as a standalone device, requiring no user intervention.  When powered up, it goes through the following steps:
 
 * Reads the configuration from its flash memory.
 * Advertises itself over Bluetooth so that the **noble Companion** app can discover and connect to it. 
