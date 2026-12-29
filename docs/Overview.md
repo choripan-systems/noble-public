@@ -25,11 +25,11 @@ Below is a list of **noble**'s main features:
 * It is configured by a simple companion app that runs on Windows, macOS, and Linux.
 * It runs on low-cost off-the-shelf hardware.
 * It can update its firmware over the Internet.
-* It is a standalone device that runs off USB power.
+* It runs off USB power.
 
-When a **noble** device is powered up, it goes through the following steps:
+Once it is configured, **noble** operates as a standalone device, requiring no user intervation.  When powered up, it goes through the following steps:
 
-* Reads the app's configuration from its flash memory.
+* Reads the configuration from its flash memory.
 * Advertises itself over Bluetooth so that the **noble Companion** app can discover and connect to it. 
 * Connects to the WiFi network using the saved credentials.
 * Gets the current date and time from a network server.
