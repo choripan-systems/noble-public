@@ -1,3 +1,5 @@
+This document gives a quick overview of **noble**, describing where it fits within your indoor cycling setup, and its main features.
+
 **noble** operates as a proxy device, sitting between the virtual cycling app and the indoor bike trainer, and any optional sensors.  **noble** connects to the trainer and optional sensors using Bluetooth Low Energy (BLE) and in turn the virtual cycling app connects to **noble** using Direct Connect (DIRCON) over WiFi:
 
 <br>
@@ -24,6 +26,27 @@ Below is a list of **noble**'s main features:
 * It runs on low-cost off-the-shelf hardware.
 * It can update its firmware over the Internet.
 * It is a standalone device that runs off USB power.
+
+When a **noble** device is powered up, it goes through the following steps:
+
+* Reads the app's configuration from its flash memory.
+* Advertises itself over Bluetooth so that the **noble Companion** app can discover and connect to it. 
+* Connects to the WiFi network using the saved credentials.
+* Gets the current date and time from a network server.
+* Scans for nearby Bluetooth devices: trainer, heart rate monitor, power meter, cadence sensor, gear shift controller.
+* Connects to the applicable discovered devices.
+* Creates the missing FTMS and ZPS, if necessary.
+* Uses mDNS to advertise itself on the WiFi network, so that it can be discovered by the virtual cycling app.
+
+In an advanced indoor trainer setup, when **noble** connects to the smart trainer, plus a heart rate monitor, a power meter, and a gear shift controller, the entire initialization process takes about 30 seconds.
+
+The screenshot below shows the popular Zwift cycling app using the **noble** device "noBLE-7C36" for trainer resistance, power, cadence, and heart rate. All data exchanged between the Zwift app and the devices is sent using DIRCON over WiFi.  No Bluetooth Low Energy (BLE) is required.  Hence the name "**noble**" :wink:
+
+<br>
+
+![Zwift on Windows 11](../assets/Zwift+noBLE.png)
+
+<br>
 
 ---
 
