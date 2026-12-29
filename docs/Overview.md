@@ -1,4 +1,4 @@
-**noble** operates as a proxy device, sitting between the virtual cycling app and the indoor trainer, translating the bidirectional messages between BLE and DIRCON:
+**noble** operates as a proxy device, sitting between the virtual cycling app and the indoor bike trainer, and any optional sensors.  **noble** connects to the trainer and optional sensors using Bluetooth Low Energy (BLE) and in turn the virtual cycling app connects to **noble** using Direct Connect (DIRCON) over WiFi:
 
 <br>
 
@@ -8,7 +8,7 @@
 
 <br>
 
-In the process of translating the message, **noble** is able to tweak the data on-the-fly as needed, before the message gets forwarded.  
+In the process of translating the message **noble** is able to tweak the data on-the-fly as needed, before the message gets forwarded.  
 
 For example, when **noble** is paired with an old bike trainer that does not report cadence (such as the Wahoo KICKR SNAP), and with a crank cadence sensor, **noble** can use the data from the cadence sensor notifications to **insert** the missing cadence value into the notifications sent by the trainer.  
 
