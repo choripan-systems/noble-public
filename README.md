@@ -5,7 +5,7 @@ It is a DIY project in which the user acquires the required hardware and install
 This public repository contains all the information you need to build, configure, and use, a **noble** device.
 
 > [!TIP]
-> Users intimidated by the idea of building their own device can purchase a pre-built **noble** device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys-info@icloud.com?subject=How%20to%20purchase%20a%20pre-built%20noble%20device) for the details.
+> Users intimidated by the idea of building their own device can purchase a pre-built **noble** device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys@icloud.com?subject=Getting%20a%20pre-built%20noble%20device&body=Hello%2C%0A%0AI%20would%20like%20more%20details%20please.) for the details.
 
 Detailed information about the project can be found in the following documents:
 
