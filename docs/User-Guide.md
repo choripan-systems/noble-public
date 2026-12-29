@@ -1,19 +1,6 @@
 # 1. Introduction
 
-**noble** is a simple device that can give a "new life" to your indoor bike trainer, by adding features that solve several real-world problems.
-
-Below are some of **noble**'s main features:
-
-* Adds Direct Connect (DIRCON) support over WiFi.
-* Can bridge over DIRCON up to 3 external Bluetooth sensors, such as heart rate monitor, crank cadence, power meter.
-* Adds Fitness Machine Service (FTMS) and Zwift Protocol Service (ZPS) support to older trainers that don't have native support for it.
-* Adds Virtual Shifting support, using a configurable drivetrain and wired or wireless gear shift controllers, to trainers that don't have native support for it.
-* It is configured by a simple companion app that runs on Windows, macOS, and Linux.
-* It runs on low-cost off-the-shelf hardware.
-* It can update its firmware over the Internet.
-* It is a standalone device that runs off USB power.
-
-The following sections describe each feature in more detail.
+This documents describes in more detail each of the main features supported by **noble**.
 
 <br>
 
@@ -57,7 +44,7 @@ DIRCON uses Multicast DNS (mDNS) to advertise itself on the local network using 
 
 <br>
 
-![mDiscover mDNS browser app](./assets/SS-01.png)
+<img src="../assets/SS-01.png" alt="mDiscover mDNS browser app" width="700">
 
 <br>
 
@@ -81,7 +68,7 @@ The screenshot below shows the Device Configuration window of the **noble Compan
 
 <br>
 
-![**noble** Companion app's Device Config window](./assets/SS-02.png)
+<img src="../assets/SS-02.png" alt="noble Companion app's Device Config window" width="700">
 
 <br>
 
@@ -137,7 +124,7 @@ The table below shows the list of "Zwift-Ready" trainers as of the time of this 
 
 When **noble** is paired with a Zwift-Ready trainer, it simply bridges verbatim the ZPS messages exchanged between the app and the trainer.  
 
-But when **noble** is paired with a trainer that does not support ZPS, but supports FTMS, then the user has the option to have **noble** emulate the ZPS, using FTMS as its back-end. The emulation is good enough to make the app think it is connected to a real Zwift-Ready trainer, while **noble** dynamically maps the ZPS messages into the equivalent FTMS messages, including the virtual shifting feature, discussed in more detail in the next section.
+But when **noble** is paired with a trainer that does not support ZPS, but supports FTMS, then the user has the option to have **noble** emulate the ZPS, using FTMS as its back-end. The emulation is good enough to make the virtual cycling app think it is connected to a real Zwift-Ready trainer, while under the hood **noble** dynamically maps the ZPS messages into the equivalent FTMS messages.
 
 <br>
 
@@ -170,15 +157,15 @@ It is important to note that **noble**'s virtual shifting feature is totally tra
 The gear shifting can be done in multiple ways:
 
 * Using the [CYCPLUS BC2](https://www.cycplus.com/products/bc2-shifter) or the [ThinkRider VS200](https://thinkrider.com/products/vs-200-virtual-shifting-controller) controllers.
-* Using a pair of hardwired mini push-buttons. 
+* Using a set of hardwired mini push-buttons. 
 * Using a web browser connected to the **noble** device.
-* Using the **noble** Companion app.
+* Using the **noble Companion** app.
 
 The screenshot below shows the Safari browser on an iPhone, connected to **noble**'s web server.  Tapping on any of the buttons allows the user to up-shift or to down-shift either the chainring or the sprocket:
 
 <br>
 
-![Gear shifting using Safari browser on iPhone](./assets/SS-04.png)
+<img src="../assets/SS-04.png" alt="Gear shifting using Safari browser on iPhone" width="400">
 
 <br>
 
@@ -198,7 +185,7 @@ The screenshot below shows the **noble** Companion app running on Windows 11, wi
 
 <br>
 
-![**noble** Companion app](./assets/noBLE-Companion-App-on-Win11.png)
+![**noble** Companion app](../assets/noBLE-Companion-App-on-Win11.png)
 
 <br>
 
@@ -223,23 +210,23 @@ The screenshots below show several popular virtual cycling apps using **noble** 
 
 <br>
 
-![FulGaz on AppleTV](./assets/FulGaz+noBLE.png)
+![FulGaz on AppleTV](../assets/FulGaz+noBLE.png)
 
 <br>
 
-![MyWhoosh on macOS](./assets/MyWhoosh+noBLE.png)
+![MyWhoosh on macOS](../assets/MyWhoosh+noBLE.png)
 
 <br>
 
-![RealVelo on Windows 11](./assets/RealVelo+noBLE.png)
+![RealVelo on Windows 11](../assets/RealVelo+noBLE.png)
 
 <br>
 
-![Rouvy on Windows 11](./assets/Rouvy+noBLE.png)
+![Rouvy on Windows 11](../assets/Rouvy+noBLE.png)
 
 <br>
 
-![Zwift on Windows 11](./assets/Zwift+noBLE.png)
+![Zwift on Windows 11](../assets/Zwift+noBLE.png)
 
 <br>
 
