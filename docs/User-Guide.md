@@ -66,7 +66,12 @@ When heart rate sensor bridging is enabled, **noble** will scan for and connect 
 
 In all cases, the Bluetooth services from the bridged devices are made available over DIRCON, thus reducing the number of simultaneous Bluetooth connections the virtual cycling app needs to handle.
 
-The screenshot below shows the Device Configuration window of the **noble Companion** app, where you can see the 4 Bluetooth devices **noble** is paired with: Wahoo KICKR used for trainer resistance, Favero Assioma power meter pedals used for power and cadence, Garmin HRM Dual used for heart rate, and CYCPLUS BC2 controller used for gear shifting:
+The screenshot below shows the Device Configuration window of the **noble Companion** app, where you can see the four Bluetooth devices **noble** is paired with:
+
+* Wahoo KICKR used for trainer resistance
+* Favero Assioma power meter pedals used for power and cadence
+* MAGENE HRM used for heart rate
+* ThinkRider VS01 controller used for gear shifting
 
 <br>
 
