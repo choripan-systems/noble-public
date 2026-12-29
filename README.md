@@ -9,7 +9,7 @@ This public repository contains all the information you need to build, configure
 
 Detailed information about the project can be found in the following documents:
 
-[Overview](./docs/Overview.md) describes **noble** and its features. You should read this doc first.
+[Overview](./docs/Overview.md) describes **noble** and its features. **You should read this document first.**
 
 [Getting-Started](./docs/Getting-Started.md) describes how to build the **noble** device.
 
