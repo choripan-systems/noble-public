@@ -40,7 +40,9 @@ and is available in the following indoor bike trainers:
 |Wahoo|KICKR CORE V2| ![Failed](https://img.shields.io/badge/-%E2%9C%98-red) | ![Success](https://img.shields.io/badge/-%E2%9C%94-brightgreen) |
 
 
-DIRCON uses Multicast DNS (mDNS) to advertise itself on the local network using the "_wahoo-fitness-tnp._tcp.local" service.  The screenshot below shows the mDiscover app (an mDNS Browser app for Windows) having discovered two DIRCON devices on the local network: a Wahoo KICKR V5 and a **noble** device.  Notice how the **noble** device advertises the Heart Rate Service (UUID 0x180d) in addition to the Fitness Machine Service (UUID 0x1826) and the Cycling Power Service (UUID 0x1818). This **noble** feature is described in the next section.
+DIRCON uses Multicast DNS (mDNS) to advertise itself on the local network using the "_wahoo-fitness-tnp._tcp.local" service name.  The screenshot below shows the mDiscover app (an mDNS Browser app for Windows) having discovered two DIRCON devices on the local network: a Wahoo KICKR V5 and a **noble** device.  
+
+Notice how the **noble** device advertises the Heart Rate Service (UUID 0x180d) in addition to the Fitness Machine Service (UUID 0x1826) and the Cycling Power Service (UUID 0x1818) the KICKR V5 trainer advertises. This **noble** feature is described in the next section.
 
 <br>
 
@@ -54,7 +56,7 @@ Some modern indoor trainers can bridge Bluetooth sensors. This is a useful featu
 
 **noble** can bridge up to 3 external Bluetooth sensors, **in addition** to the indoor trainer.  This allows you to fully utilize your gear, by pairing **noble** with a heart rate monitor, a crank cadence sensor, and a pedal power meter, all at once.  
 
-While all trainers report power, not all of them report cadence, such as on the older KICKR SNAP and KICKR V1 trainers.  And even when the trainer reports cadence, its value may not be accurate under some riding conditions.  That is the case with the KICKR V5, which reports inaccurate cadence values when the gear ratio is below 1:1, as when you are on the smaller 34T chainring and the largest 36t cassette.  Being able to bridge an accurate crank arm cadence sensor solves those problems.
+While most smart trainers report power, not all of them report cadence, such as on the older KICKR SNAP and KICKR V1 trainers.  And even when the trainer reports cadence, its value may not be accurate under some riding conditions.  That is the case with the KICKR V5, which reports inaccurate cadence values when the mechanical gear ratio is below 1:1, as when you are on the smaller 34T chainring and the largest 36t cassette.  Being able to bridge an accurate crank arm cadence sensor solves those problems.
 
 When cadence sensor bridging is enabled, **noble** will scan for and connect to a device that advertises the Bluetooth "Cycling Speed and Cadence Service" (CSCS).  It will use the data in the CSCS notifications either to insert or to replace the cadence data sent in the FTMS "Indoor Bike Data" and in the CPS "Cycling Power Measurement notifications".
 
@@ -74,7 +76,7 @@ The screenshot below shows the Device Configuration window of the **noble Compan
 
 # 4. Fitness Machine Service
 
-Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and to install a driver, in order to use it.
+Early smart indoor trainers were managed using the ANT+ "Fitness Equipment Controller" (FE-C) protocol.  The problem with ANT+ is that it is not natively supported by the typical devices (PC, Mac, AppleTV, etc) used to run the virtual cycling apps, requiring the user to purchase an [ANT+ USB adapter](https://www.wahoofitness.com/devices/indoor-cycling/parts-components/usb-ant-kit-buy) and to install a driver, in order to use it.
 
 Before the Bluetooth SIG released the FTMS specification, some trainers (such as Tacx) allowed the use of FE-C over Bluetooth instead of ANT+ to control the trainer, and used CPS to report power and cadence.  Similarly, some early Wahoo trainers (such as the KICKR SNAP and KICKR V1) used a private extension to the CPS to control the trainer, instead of FE-C over BLE.
 
@@ -132,13 +134,13 @@ But when **noble** is paired with a trainer that does not support ZPS, but suppo
 
 Virtual shifting was originally intoduced in high-end smart bikes, such as the Wattbike Atom (2017), the Tacx Neo Bike (2019), and the Wahoo KICKR Bike (2019).  But the feature was popularized in late 2023 when Zwift introduced its "Hub One" indoor trainer, with the CLICK controller and the single-sprocket "Zwift Cog".  
 
-More recently Zwift licensed its technology to other indoor trainer vendors, which incorporated it in their "Zwift Ready" models, such as the Wahoo KICKR CORE V2, Tacx Neo 2T, Elite Justo, etc.
+More recently Zwift licensed its technology to other smart trainer manufacturers, which incorporated it in their "Zwift Ready" models, such as the Wahoo KICKR CORE V2, Tacx Neo 2T, Elite Justo, etc.
 
 Virtual shifting offers several distinct benefits over traditional mechanical shifting for indoor cycling. The primary advantages include:
 
 * **Quieter Operation:** Indoor training amplifies drivetrain noise due to acoustics in enclosed rooms. Because virtual shifting locks the chain onto a single sprocket in a straight line, it reduces the metallic clanking, chain rubbing, and derailleur noise associated with mechanical shifting.
 
-* **No Chain Drops or Missed Gears:** Changing gears under heavy climbing loads indoors often leads to skipped teeth, grinding, or dropped chains. Virtual shifting happens instantly and flawlessly via software, meaning you can change gears while pushing maximum sprint wattage without any mechanical strain.
+* **No Chain Drops or Missed Gears:** Changing gears under heavy climbing loads indoors can lead to skipped teeth, grinding, or dropped chains. Virtual shifting happens instantly and flawlessly via software, meaning you can change gears while pushing maximum sprint wattage without any mechanical strain.
 
 * **Universal Bike Compatibility:** A traditional direct-drive trainer requires a cassette that matches your specific bike's drivetrain (e.g., an 11-speed Shimano cassette won't work flawlessly with a 12-speed SRAM bike). Virtual shifting utilizes a single-sprocket setup, allowing a 7-speed commuter bike, a 10-speed mountain bike, and a 12-speed road bike to share the exact same trainer without changing parts.
 
@@ -189,7 +191,7 @@ The screenshot below shows the **noble** Companion app running on Windows 11, wi
 
 <br>
 
-A detailed description of the **noble** Companion app can be found [here](https://github.com/choripan-systems/Documentation/blob/main/nobleComp/App-Install-On-Windows.md).
+A detailed description of the **noble Companion** app can be found [here](https://github.com/choripan-systems/Documentation/blob/main/nobleComp/App-Install-On-Windows.md).
 
 <br>
 
@@ -204,7 +206,7 @@ When a **noble** device is powered up, it goes through the following steps:
 * Connects to the applicable discovered devices.
 * Uses mDNS to advertise itself on the WiFi network as a DIRCON device.
 
-In an advanced indoor trainer setup, when **noble** connects to the indoor trainer, a heart rate monitor, a power meter, and a gear shift controller, the entire initialization process takes about 45 seconds.
+In an advanced indoor trainer setup, when **noble** connects to the smart trainer, a heart rate monitor, a power meter, and a gear shift controller, the entire initialization process takes about 30 seconds.
 
 The screenshots below show several popular virtual cycling apps using **noble** for trainer control, power, cadence, and heart rate. All data exchanged between the app and the devices is sent using DIRCON over WiFi.  No Bluetooth Low Energy (BLE) is required.  Hence the name "**noble**" ...
 
