@@ -10,7 +10,7 @@ This document gives a quick overview of **noble**, describing where it fits with
 
 <br>
 
-In the process of translating the message **noble** is able to tweak the data on-the-fly as needed, before the message gets forwarded.  
+In the process of bridging the messages between DIRCON and BLE **noble** is able to tweak the data on-the-fly as needed.  
 
 For example, when **noble** is paired with an old bike trainer that does not report cadence (such as the Wahoo KICKR SNAP), and with a crank cadence sensor, **noble** can use the data from the cadence sensor notifications to **insert** the missing cadence value into the notifications sent by the trainer.  
 
@@ -34,8 +34,9 @@ Once it is configured, **noble** operates as a standalone device, requiring no u
 * Connects to the WiFi network using the saved credentials.
 * Gets the current date and time from a network server.
 * Scans for nearby Bluetooth devices: trainer, heart rate monitor, power meter, cadence sensor, gear shift controller.
-* Connects to the applicable discovered devices.
+* Connects to the applicable discovered BLE devices.
 * Creates the missing FTMS and ZPS, if necessary.
+* Starts a WebSock server for the user to connect to it using a mobile browser.
 * Uses mDNS to advertise itself on the WiFi network, so that it can be discovered by the virtual cycling app.
 
 In an advanced indoor trainer setup, when **noble** connects to the smart trainer, plus a heart rate monitor, a power meter, and a gear shift controller, the entire initialization process takes about 30 seconds.
