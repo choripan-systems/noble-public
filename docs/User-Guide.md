@@ -6,11 +6,11 @@ This documents describes in more detail each of the main features supported by *
 
 # 2. Direct Connect
 
-Most virtual cycling apps connect to the smart bike trainer via Bluetooth Low Energy (BLE) and use the BLE standard Fitness Machine Service (FTMS) and the Cycling Power Service (CPS) to interact with the trainer.
+Most virtual cycling apps connect to the smart bike trainer via Bluetooth Low Energy (BLE) and use the standard Fitness Machine Service (FTMS) and Cycling Power Service (CPS) to interact with the trainer.
 
 BLE is ubiquitous, supported by all devices where those virtual cycling apps can run.  However, being a low-power wireless technology operating in the crowded 2.4 GHz band, BLE is subject to occasional connection drops due to a weak signal or to interference with other nearby devices operating in the same frequency band. This is not good when you are in the middle of a virtual cycling race!
 
-To address these issues, Wahoo Fitness ® developed the Direct Connect (DIRCON) protocol, which allows the virtual cycling app and the smart trainer to communicate over WiFi or wired Ethernet, instead of BLE.  Even though WiFi uses the same 2.4 GHz band as BLE, WiFi's 30-100 mW radio signal power is stronger than BLE's 1-6 mW, offering a more stable and faster connection.
+To address these issues, Wahoo Fitness ® developed the Direct Connect (DIRCON) protocol, which allows the virtual cycling app and the smart trainer to communicate over WiFi or wired Ethernet, instead of BLE.  Even though WiFi operates in the same 2.4 GHz band as BLE, WiFi's 30-100 mW radio signal power is stronger than BLE's 1-6 mW, offering a more stable and faster connection.
 
 For an in-depth review of DIRCON, you can read [this](https://www.dcrainmaker.com/2021/01/wahoo-starts-shipping-kickr-2020-direct-connect-cable-hands-on-details.html) blog post by DC Rainmaker, or watch [this](https://youtu.be/XtIM5675dLo?si=B5nM_biNNlvfmuu2) video from Shane Miller.
 
@@ -204,7 +204,7 @@ Below is a list of some of the things you can do with it:
 * Dynamically adjust the Power Boost threshold and level during the activity.
 * Perform an Over-the-Air (OTA) firmware update.
 
-The screenshot below shows the **noble** Companion app running on Windows 11, with the app's main window showing 3 **noble** deices discovered over Bluetooth, and with the app connected to the **noble**-7C36 device:
+The screenshot below shows the **noble** Companion app running on Windows 11, with the app's main window showing 3 **noble** deices discovered over Bluetooth, and with the app connected to the **noble-7C36** device:
 
 <br>
 
