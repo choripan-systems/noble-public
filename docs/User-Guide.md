@@ -172,7 +172,23 @@ The screenshot below shows the Safari browser on an iPhone, connected to **noble
 
 <br>
 
-<img src="../assets/SS-04.png" alt="Gear shifting using Safari browser on iPhone" width="400">
+<img src="../assets/SS-04.png" alt="Gear shifting using Safari browser on iPhone" height="500">
+
+<br>
+
+Virtual shifting in **noble** can operate in two different modes:
+
+* When **noble** is paired with a trainer that supports ZPS, or when **noble** is emulating ZPS on a plain FTMS traimer, then the gear shifting is driven by the virtual cycling app, which is paired with the gear shift controller device.  In this case **noble** simply forwards the app's gear shift commands verbatim to the trainer.
+
+* When **noble** is paired with a plain FTMS trainer and the virtual shifting feature is enabled, then the virtual shifting is driven by **noble** itself.  The gear shift events can be triggered by either the wired push buttons, by a supported BLE gear shift controller, or by a web browser connected to the **noble** device over WiFi. In this mode, the rider is able to use virtual shifting even when the cycling app has no support for it, like in the case of FulGaz.  
+
+When **noble** is in charge of virtual shifting, the feature is implemented by having **noble** dynamically adjust the gradient and rolling/wind resistance coefficient values sent by the cycling app to the trainer.  The values are adjusted so that the trainer generates the actual resistance the rider would feel pedaling in the current virtual gear.
+
+Below you can see **noble**'s virtual shifting in action, while riding the "Monitor Pass West" virtual route, which is a Cat 1 climb in Alpine County, California. The virtual drivetrain used in this ride was the Shimano 2x12 50/34 11-36, with the fixed mechanical gear ratio set to 2.429, by using the 34T ring and the 14T cog.  The first graph shows how the raw gradient value sent by the cycling app (red line) is adjusted by **noble** (green line) before it gets forwarded to the trainer, based on the current virtual gear ratio (blue line). The second graph is similar, but it shows the dynamic adjustment of the wind resistance coefficient sent to the trainer.  In both cases you can click on the graph to view it in higher resolution.
+
+<img src="../assets/virtual-shifting-gradient-vs-gear-ratio.png" alt="Gradient vs. Virtual Gear Ratio" width="600">
+
+<img src="../assets/virtual-shifting-cwr-vs-gear-ratio.png" alt="Wind resistance coefficient vs. Virtual Gear Ratio" width="600">
 
 <br>
 
@@ -204,16 +220,19 @@ A detailed description of the **noble Companion** app can be found [here](https:
 
 When a **noble** device is powered up, it goes through the following steps:
 
-* Reads the app's configuration from its flash memory.
-* Connects to the WiFi network.
+* Reads the configuration from its flash memory.
+* Advertises itself over Bluetooth so that the **noble Companion** app can discover and connect to it. 
+* Connects to the WiFi network using the saved credentials.
 * Gets the current date and time from a network server.
 * Scans for nearby Bluetooth devices: trainer, heart rate monitor, power meter, cadence sensor, gear shift controller.
-* Connects to the applicable discovered devices.
-* Uses mDNS to advertise itself on the WiFi network as a DIRCON device.
+* Connects to the applicable discovered BLE devices.
+* Creates the missing FTMS and ZPS, if necessary.
+* Starts a WebSock server for the user to connect using a mobile browser.
+* Uses mDNS to advertise itself on the WiFi network, so that it can be discovered by the virtual cycling app.
 
 In an advanced indoor trainer setup, when **noble** connects to the smart trainer, a heart rate monitor, a power meter, and a gear shift controller, the entire initialization process takes about 30 seconds.
 
-The screenshots below show several popular virtual cycling apps using **noble** for trainer control, power, cadence, and heart rate. All data exchanged between the app and the devices is sent using DIRCON over WiFi.  No Bluetooth Low Energy (BLE) is required.  Hence the name "**noble**" ...
+The screenshots below show several popular virtual cycling apps using **noble** for trainer control, power, cadence, and heart rate. All data exchanged between the app and the devices is sent using DIRCON over WiFi.
 
 <br>
 
