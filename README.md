@@ -1,11 +1,13 @@
 **noble** is a simple device that "increases the IQ" of your smart bike trainer.
 
-It is a DIY project in which the user acquires the required hardware and installs the supplied firmware to create a working unit.  
+It is a DIY project in which the user creates a working device by buying the required hardware and installing the supplied free firmware.  
 
-This public repository contains all the information you need to build, configure, and use, a **noble** device.
+This public repository contains all the information you need to build, configure, and use, a **noble** device. 
 
-> [!TIP]
-> Users intimidated by the idea of building their own device can purchase a pre-built **noble** device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys@icloud.com?subject=Getting%20a%20pre-built%20noble%20device&body=Hello%2C%0A%0AI%20would%20like%20more%20details%20please.) for the details.
+> [!IMPORTANT]
+> While the **noble** firmware is free, this is **not** an "open source" project. Read the Terms of Use document to learn what you can and cannot do with the **noble** firmware. 
+
+Users intimidated by the idea of building their own **noble** device have the option to purchase a pre-built device that is ready to work out-of-the-box. Contact [Choripan Systems](mailto:chorisys@icloud.com?subject=Getting%20a%20pre-built%20noble%20device&body=Hello%2C%0A%0AI%20would%20like%20more%20details%20please.) for the details.
 
 Detailed information about the project can be found in the following documents:
 
