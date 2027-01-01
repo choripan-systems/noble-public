@@ -184,7 +184,13 @@ Virtual shifting in **noble** can operate in two different modes:
 
 When **noble** is in charge of virtual shifting, the feature is implemented by having **noble** dynamically adjust the gradient and rolling/wind resistance coefficient values sent by the cycling app to the trainer.  The values are adjusted so that the trainer generates the actual resistance the rider would feel pedaling in the current virtual gear.
 
-Below you can see **noble**'s virtual shifting in action, while riding the "Monitor Pass West" virtual route, which is a Cat 1 climb in Alpine County, California. The virtual drivetrain used in this ride was the Shimano 2x12 50/34 11-36, with the fixed mechanical gear ratio set to 2.429, by using the 34T ring and the 14T cog.  The first graph shows how the raw gradient value sent by the cycling app (red line) is adjusted by **noble** (green line) before it gets forwarded to the trainer, based on the current virtual gear ratio (blue line). The second graph is similar, but it shows the dynamic adjustment of the wind resistance coefficient sent to the trainer.  In both cases you can click on the graph to view it in higher resolution.
+Below you can see **noble**'s virtual shifting feature in action, while riding the "Monitor Pass West" virtual route, which is a Cat 1 climb in Alpine County, California. The virtual drivetrain used in this ride was the Shimano 2x12 50/34 11-36, with the fixed mechanical gear ratio set to 2.429, by using the 34T ring and the 14T cog.  
+
+The first graph shows how the raw gradient value sent by the cycling app (red line) is adjusted by **noble** (green line) before it gets forwarded to the trainer, based on the gear ratio (blue line) of the virtual gear in use at the time. With the selected 2x12 drivetrain, the gear ratio of the 24 virtual gears range between 0.944 (34T/36T) and 4.545 (50T/11T).  
+
+The second graph is similar, but it shows the dynamic adjustment of the wind resistance coefficient sent to the trainer.  
+
+In both cases you can click on the graph to view it in higher resolution.
 
 <img src="../assets/virtual-shifting-gradient-vs-gear-ratio.png" alt="Gradient vs. Virtual Gear Ratio" width="600">
 
